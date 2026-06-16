@@ -1,0 +1,42 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 60vh;
+  gap: 1.5rem;
+}
+
+.home-container h1 {
+  font-size: 3rem;
+  color: #0f172a;
+}
+
+.home-container h2 {
+  font-size: 1.8rem;
+  color: #791E94;
+  font-weight: 500;
+}
+
+.home-container p {
+  font-size: 1.2rem;
+  color: #475569;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.cta-button {
+  padding: 0.8rem 2rem;
+  background-color: #791E94;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+  background-color: #0e7490;
+}

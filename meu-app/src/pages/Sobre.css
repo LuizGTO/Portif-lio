@@ -1,0 +1,38 @@
+.sobre-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #0f172a;
+}
+
+.sobre-conteudo p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.sobre-conteudo h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #1e293b;
+}
+
+.habilidades-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+}
+
+.habilidade-item {
+  background-color: #e2e8f0;
+  color: #334155;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.cta-button{
+  margin-top: 50px;
+}
